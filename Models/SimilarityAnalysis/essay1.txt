@@ -1,0 +1,11 @@
+A DBMS is a system that allows users to create, modify, and query databases while ensuring data integrity, security, and efficient data access. Unlike traditional file systems, DBMS minimizes data redundancy, prevents inconsistencies, and simplifies data management with features like concurrent access and backup mechanisms. It organizes data into tables, views, schemas, and reports, providing a structured approach to data management.
+
+Example:
+A university database can store and manage student information, faculty records, and administrative data, allowing seamless retrieval, insertion, and deletion of information as required.
+
+Key Features of DBMS
+Data Modeling: Tools to create and modify data models, defining the structure and relationships within the database.
+Data Storage and Retrieval: Efficient mechanisms for storing data and executing queries to retrieve it quickly.
+Concurrency Control: Ensures multiple users can access the database simultaneously without conflicts.
+Data Integrity and Security: Enforces rules to maintain accurate and secure data, including access controls and encryption.
+Backup and Recovery: Protects data with regular backups and enables recovery in case of system failures.

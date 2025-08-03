@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pkl
+*.h5
+*.ipynb_checkpoints
+*.log
+
+# Virtual environments
+venv/
+.env/
+
+# Data
+*.csv
+*.tsv
+*.json
+*.xlsx
+
+# Jupyter
+.ipynb_checkpoints/
+
+# System files
+.DS_Store
+Thumbs.db
